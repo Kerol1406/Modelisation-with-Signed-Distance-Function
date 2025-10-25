@@ -1,0 +1,23 @@
+# Ignorer les environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers de configuration personnels
+.env
+
+# Notebooks et caches
+.ipynb_checkpoints/
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Autres
+.DS_Store
